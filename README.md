@@ -1,4 +1,4 @@
-# Olá! Eu sou o Henrique Silva 👋
+# Olá! Eu sou o Herique Silva 👋
 
 Estudante de **Sistemas de Informação** apaixonado por tecnologia e em constante aprendizado.
 
